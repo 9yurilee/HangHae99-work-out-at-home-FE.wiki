@@ -30,7 +30,7 @@
 <img align="center" width="670" alt="스크린샷 2022-04-02 오후 8 15 45" src="https://user-images.githubusercontent.com/97436315/161387369-8bf1be70-0864-418e-a65c-f7477b427552.png">
 
 
-# 미디어쿼리 : @media 와 matchMedia메소드
+## 미디어쿼리 : @media 와 matchMedia메소드
 1. 이 때, MatchMedia 메소드를 이용하여 미디어쿼리 조건에 도달할 경우 해당 랜딩페이지를 띄울 수 있도록 했지만, 재렌더링이 일어나야만 해당 랜딩페이지가 나타나는 문제와 마주했다.
 2. 모바일 랜딩 페이지는 MatchMedia 메소드를 이용해 모바일로 ‘접속'시 모바일인지 아닌지를 판단해 띄우기로 하고, 태블릿 세로형 랜딩페이지는 MatchMedia가 아니라 CSS에 미디어쿼리를 작성하여, 해당 조건에 도달할 경우 랜딩 페이지를 띄우는 방법으로 했다.
 <img align="center" width="744" alt="스크린샷 2022-04-02 오후 8 22 12" src="https://user-images.githubusercontent.com/97436315/161387349-41bfd9f6-2735-43a3-994e-6c70688aa775.png">
