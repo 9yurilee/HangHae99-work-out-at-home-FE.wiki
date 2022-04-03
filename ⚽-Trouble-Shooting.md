@@ -268,9 +268,9 @@ socket.on("emoji", (remoteSocketId) => {
 });
 ```
 
-#### + 추가 사항
+**+ 추가 사항**
 
-#### 2. useEffect로 묶이지 않은 socket Event 때문이라고?😨
+_useEffect로 묶이지 않은 socket Event 때문이라고?😨_
 
 사실 이 부분은 멘토링 과정에서 코드 리뷰를 하다가 나온 내용이다. 멘토님이 코드를 보시고는 useEffect에 넣지 않으면 state가 바뀔 때 마다 페이지가 리-렌더링 될 것이고, 그러면 그때 마다 새로운 socket이 연결되는 것이라고 하셨다.
 
@@ -282,7 +282,7 @@ socket.on("emoji", (remoteSocketId) => {
 
 그래서 이후 useState로 관리를 해주고 useEffect 안에 모든 socket함수를 넣고 나니, 렌더링 되는 과정도 브라우저에서 경량화 된 것을 체감할 수 있었다.
 
-### 결론
+4. 결론
 
 **Socket Event를 관리 할 때는 useEffect안에 넣어둠으로써 재렌더링을 방지하고, 데이터가 유실 될 경우 useState를 통해 관리할 수 있다.**
 
