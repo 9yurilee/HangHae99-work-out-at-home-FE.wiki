@@ -8,8 +8,9 @@
 + 강경묵: https://github.com/G-moog
 + 김승호: https://github.com/naho199345
 
-## Front-End 기술스택
+<br>
 
+## Front-End 기술스택
 <p align="center">
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/github actions-2088FF?style=for-the-badge&logo=github actions&logoColor=white">  
@@ -28,6 +29,7 @@
 <br>
 <br>
 
+<br>
 
 ## 프로젝트 구조
 
